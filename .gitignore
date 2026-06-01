@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# LaTeX build artifacts
+doc/report.aux
+doc/report.log
+doc/report.out
+doc/report.toc
+
+# Datasets
+*.jsonl
+input/
